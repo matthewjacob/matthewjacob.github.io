@@ -1,10 +1,10 @@
 # main links
 main:
-  - title: "Home"
-    url: /
-  - title: "Research"
-    url: /research/
-  - title: "CV"
-    url: /assets/files/matthew_jacob_cv.pdf
+  # - title: "Home"
+  #   url: /
+  # - title: "Research"
+  #   url: /research/
+  # - title: "CV"
+  #   url: /assets/files/matthew_jacob_cv.pdf
   # - title: "Sitemap"
   #   url: /sitemap/

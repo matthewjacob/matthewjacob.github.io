@@ -1,4 +1,6 @@
 ---
+# Unpublished: the research page (_pages/research.md) is now the home page. To bring this page back, delete the next line and set research.md's permalink back to /research/.
+published: false
 permalink: /
 title: "Matthew Jacob"
 description: "Matthew Jacob is a PhD candidate in Public Policy (Economics) at Harvard, researching public and labor economics, housing, intergenerational mobility, and social capital."
